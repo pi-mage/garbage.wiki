@@ -15,7 +15,7 @@ Site web prêt à l'emploi pour gérer ses photos simplement et y accéder n'imp
 ## Gestion des algorithmes
 
 https://miro.com/welcomeonboard/C9QPkEPlHyHQyAdC9LLnZ9y00x3p09rrxzDsoybz8qYTzSAzoIq5FqHYW8Qs6pfn
-![My First Board](https://github.com/pi-mage/pi-mage.wiki/blob/master/My First Board.jpg?raw=true)
+![My First Board]()
 ## Maquettes 
 
 ### Page principale, liste de toutes les images et des catégories
